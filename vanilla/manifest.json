@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "ReplyCounter – X Reply Tracker",
+  "name": "Vanilla ReplyCounter – X Reply Tracker",
   "version": "0.1.0",
   "description": "Track how many replies you send per day on X (Twitter) and hit your daily engagement goal.",
   "permissions": [

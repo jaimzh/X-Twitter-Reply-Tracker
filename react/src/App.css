@@ -1,0 +1,90 @@
+.container {
+  width: 320px;
+  padding: 24px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+h1 {
+  margin: 0 0 24px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.count-display {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.count {
+  font-size: 64px;
+  font-weight: 700;
+  color: #1d9bf0;
+  line-height: 1;
+}
+
+.target {
+  font-size: 32px;
+  font-weight: 500;
+  color: #536471;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #eff3f4;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #1d9bf0 0%, #0c7abf 100%);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.info {
+  text-align: center;
+}
+
+.date {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #536471;
+}
+
+.status {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #0f1419;
+}
+
+@media (prefers-color-scheme: dark) {
+  .container {
+    background-color: #15202b;
+  }
+
+  h1 {
+    color: #ffffff;
+  }
+
+  .progress-bar {
+    background-color: #253341;
+  }
+
+  .date {
+    color: #8b98a5;
+  }
+
+  .status {
+    color: #ffffff;
+  }
+}
+
