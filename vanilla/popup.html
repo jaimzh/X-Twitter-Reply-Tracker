@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ReplyCounter</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        margin: 0;
+        padding: 12px 16px;
+        min-width: 180px;
+        background: #0f172a;
+        color: #e5e7eb;
+      }
+
+      .title {
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        opacity: 0.7;
+        margin-bottom: 4px;
+      }
+
+      .count {
+        font-size: 28px;
+        font-weight: 600;
+        margin-bottom: 4px;
+      }
+
+      .target {
+        font-size: 12px;
+        opacity: 0.8;
+        margin-bottom: 8px;
+      }
+
+      .date {
+        font-size: 11px;
+        opacity: 0.6;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="title">Today's replies</div>
+    <div id="count" class="count">0 / 100</div>
+    <div id="target" class="target"></div>
+    <div id="date" class="date"></div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
