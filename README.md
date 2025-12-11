@@ -1,4 +1,4 @@
-# X Reply Tracker
+# 100-Replies: X(Twitter) Reply Tracker
 
 A simple tool to track your daily replies on X (formerly Twitter). The goal is to hit 100 replies per day.
 

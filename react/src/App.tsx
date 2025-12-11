@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { RotateCcw } from "lucide-react";
 import Header from "./components/Header";
 import StatusMessage from "./components/StatusMessage";
 import BottomStatusBar from "./components/BottomStatusBar";
@@ -99,7 +100,7 @@ function App() {
           </div>
           <div className="flex justify-between text-xs text-zinc-500 px-1">
             <span>0</span>
-            <span>{percentage.toFixed(0)}%</span>
+            {/* <span>{percentage.toFixed(0)}%</span> */}
             <span>{DAILY_TARGET}</span>
           </div>
         </div>
@@ -112,6 +113,7 @@ function App() {
           onClick={handleReset}
           className="reset-btn"
         >
+          <RotateCcw size={16} />
           Reset Counter
         </button>
 
