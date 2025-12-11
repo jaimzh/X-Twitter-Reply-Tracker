@@ -4,10 +4,11 @@ A simple tool to track your daily replies on X (formerly Twitter). The goal is t
 
 ## Project Structure
 
-This project contains two versions of the same app, built for learning purposes:
+This project contains two versions of the same app(kinda), built for learning purposes:
 
 1.  **`vanilla/`**: The basic version built with just HTML, CSS, and JavaScript. No frameworks.
 2.  **`react/`**: The modern version built with React, TypeScript, and Tailwind CSS.
+3. might try using a proper chrome extension framework next
 
 ## Features
 
