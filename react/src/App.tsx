@@ -115,7 +115,7 @@ function App() {
       <Header />
 
       {/* Main Content Area */}
-      <main className="flex-1 flex flex-col items-center justify-center relative z-10 px-8">
+      <main className="flex-1 flex t flex-col items-center justify-center relative z-10 px-8">
         {/* Progress Ring Container */}
         <CircleTracker
           percentage={percentage}
